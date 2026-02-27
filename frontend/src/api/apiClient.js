@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000'
+const API_BASE = 'https://ai-data-assistant-am5u.onrender.com'
 
 export const uploadDataset = async (file) => {
   const formData = new FormData()
